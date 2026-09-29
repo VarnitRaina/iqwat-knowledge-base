@@ -2,6 +2,16 @@
 
 > **iqwat** is a Kashmiri Pandit (KP) community app built by Varnit, Kanjam, and Siddharth, with Kay as the project lead. This document captures every architectural decision, concept learned, and technical detail from building the notification service.
 
+## Quick Start — Clone Both Repos
+
+```bash
+# Knowledge base (this repo) — architecture docs, concepts, decisions
+git clone https://github.com/VarnitRaina/iqwat-knowledge-base.git
+
+# Codebase backup — full source code snapshot
+git clone https://github.com/VarnitRaina/iqwat-codebase.git
+```
+
 ---
 
 ## Table of Contents
